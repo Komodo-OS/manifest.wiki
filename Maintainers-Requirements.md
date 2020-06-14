@@ -14,4 +14,4 @@ Before you apply to add your device into our list of official devices, you shoul
 
 5. You must show the real device sources being used.
 
-6. Your device must be in accordance with the Device Requirements
+6. Your device must be in accordance with the [Device Requirements](https://github.com/Komodo-OS-Rom/manifest/wiki/Device-Requirements)
