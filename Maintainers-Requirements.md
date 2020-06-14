@@ -14,4 +14,10 @@ Before you apply to add your device into our list of official devices, you shoul
 
 5. You must show the real device sources being used.
 
-6. Your device must be in accordance with the [Device Requirements](https://github.com/Komodo-OS-Rom/manifest/wiki/Device-Requirements)
+6. You must test every build before sending an [OTA](https://github.com/Komodo-OS-Devices/Komodo-OS-Devices.github.io/tree/master/updater) update to users. Each build must be thoroughly vetted by the maintainer before it is released, and all hardware and software functionalities MUST be tested before a build is released. Releasing untested builds can (and will) lead to your maintainership being revoked.
+
+    6.1 You must edited in [Komodo Web](https://github.com/Komodo-OS-Devices/Komodo-OS-Devices.github.io/tree/master/dl) every release.
+
+    6.2 You must fill in your data device in [here](https://github.com/Komodo-OS-Devices/Komodo-OS-Devices.github.io/blob/master/official_device/devices.json), if you accept.
+
+7. Your device must be in accordance with the [Device Requirements](https://github.com/Komodo-OS-Rom/manifest/wiki/Device-Requirements)
