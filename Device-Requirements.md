@@ -2,7 +2,7 @@
 
 1. The device must have complete hardware compatibility corresponding to the stock ROM, it must work on Komodo OS.
 
-2. You are DT must be uploaded to [Komodo Devices](https://github.com/Komodo-OS-Devices).
+2. You are DT must be uploaded to [Komodo Devices](https://github.com/Komodo-OS-Devices) and privating source isnt allowed.
 
 3. You must merge vendor in brand names. example [view here](https://github.com/Komodo-OS-Devices/vendor_xiaomi).
 
