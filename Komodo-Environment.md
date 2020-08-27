@@ -1,1 +1,1 @@
-## This list komodo environment for your bring tree
+## This list komodo environment for your bring up device tree
